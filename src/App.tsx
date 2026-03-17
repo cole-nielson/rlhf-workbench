@@ -8,11 +8,11 @@ const Arena = lazy(() => import("@/pages/Arena"));
 const Evaluation = lazy(() => import("@/pages/Evaluation"));
 const Detective = lazy(() => import("@/pages/Detective"));
 const Alignment = lazy(() => import("@/pages/Alignment"));
-const Pipeline = lazy(() => import("@/pages/learn/Pipeline"));
-const Failures = lazy(() => import("@/pages/learn/Failures"));
+const Pipeline = lazy(() => import("@/pages/learn/PipelineDeepDive"));
+const Failures = lazy(() => import("@/pages/learn/FailureTaxonomy"));
 const EvaluationDesign = lazy(() => import("@/pages/learn/EvaluationDesign"));
 const AlignmentMethods = lazy(() => import("@/pages/learn/AlignmentMethods"));
-const Industry = lazy(() => import("@/pages/learn/Industry"));
+const Industry = lazy(() => import("@/pages/learn/IndustryLandscape"));
 const Quiz = lazy(() => import("@/pages/Quiz"));
 
 function PageLoader() {
