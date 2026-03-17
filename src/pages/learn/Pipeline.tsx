@@ -1,0 +1,7 @@
+export default function Pipeline() {
+  return (
+    <div className="flex items-center justify-center min-h-[60vh]">
+      <h1 className="text-2xl font-semibold text-gray-200">RLHF Pipeline</h1>
+    </div>
+  );
+}
