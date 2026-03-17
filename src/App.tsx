@@ -2,6 +2,7 @@ import { lazy, Suspense } from "react";
 import { Routes, Route } from "react-router-dom";
 import { Shell } from "@/components/layout/Shell";
 import { LoadingState } from "@/components/ui/LoadingState";
+import { ErrorBoundary } from "@/components/ui/ErrorBoundary";
 
 const Home = lazy(() => import("@/pages/Home"));
 const Arena = lazy(() => import("@/pages/Arena"));
@@ -26,89 +27,111 @@ export default function App() {
         <Route
           path="/"
           element={
-            <Suspense fallback={<PageLoader />}>
-              <Home />
-            </Suspense>
+            <ErrorBoundary>
+              <Suspense fallback={<PageLoader />}>
+                <Home />
+              </Suspense>
+            </ErrorBoundary>
           }
         />
         <Route
           path="/arena"
           element={
-            <Suspense fallback={<PageLoader />}>
-              <Arena />
-            </Suspense>
+            <ErrorBoundary>
+              <Suspense fallback={<PageLoader />}>
+                <Arena />
+              </Suspense>
+            </ErrorBoundary>
           }
         />
         <Route
           path="/evaluation"
           element={
-            <Suspense fallback={<PageLoader />}>
-              <Evaluation />
-            </Suspense>
+            <ErrorBoundary>
+              <Suspense fallback={<PageLoader />}>
+                <Evaluation />
+              </Suspense>
+            </ErrorBoundary>
           }
         />
         <Route
           path="/detective"
           element={
-            <Suspense fallback={<PageLoader />}>
-              <Detective />
-            </Suspense>
+            <ErrorBoundary>
+              <Suspense fallback={<PageLoader />}>
+                <Detective />
+              </Suspense>
+            </ErrorBoundary>
           }
         />
         <Route
           path="/alignment"
           element={
-            <Suspense fallback={<PageLoader />}>
-              <Alignment />
-            </Suspense>
+            <ErrorBoundary>
+              <Suspense fallback={<PageLoader />}>
+                <Alignment />
+              </Suspense>
+            </ErrorBoundary>
           }
         />
         <Route
           path="/learn/pipeline"
           element={
-            <Suspense fallback={<PageLoader />}>
-              <Pipeline />
-            </Suspense>
+            <ErrorBoundary>
+              <Suspense fallback={<PageLoader />}>
+                <Pipeline />
+              </Suspense>
+            </ErrorBoundary>
           }
         />
         <Route
           path="/learn/failures"
           element={
-            <Suspense fallback={<PageLoader />}>
-              <Failures />
-            </Suspense>
+            <ErrorBoundary>
+              <Suspense fallback={<PageLoader />}>
+                <Failures />
+              </Suspense>
+            </ErrorBoundary>
           }
         />
         <Route
           path="/learn/evaluation-design"
           element={
-            <Suspense fallback={<PageLoader />}>
-              <EvaluationDesign />
-            </Suspense>
+            <ErrorBoundary>
+              <Suspense fallback={<PageLoader />}>
+                <EvaluationDesign />
+              </Suspense>
+            </ErrorBoundary>
           }
         />
         <Route
           path="/learn/alignment-methods"
           element={
-            <Suspense fallback={<PageLoader />}>
-              <AlignmentMethods />
-            </Suspense>
+            <ErrorBoundary>
+              <Suspense fallback={<PageLoader />}>
+                <AlignmentMethods />
+              </Suspense>
+            </ErrorBoundary>
           }
         />
         <Route
           path="/learn/industry"
           element={
-            <Suspense fallback={<PageLoader />}>
-              <Industry />
-            </Suspense>
+            <ErrorBoundary>
+              <Suspense fallback={<PageLoader />}>
+                <Industry />
+              </Suspense>
+            </ErrorBoundary>
           }
         />
         <Route
           path="/quiz"
           element={
-            <Suspense fallback={<PageLoader />}>
-              <Quiz />
-            </Suspense>
+            <ErrorBoundary>
+              <Suspense fallback={<PageLoader />}>
+                <Quiz />
+              </Suspense>
+            </ErrorBoundary>
           }
         />
       </Route>
