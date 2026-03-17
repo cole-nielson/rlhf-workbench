@@ -5,7 +5,7 @@ export type ModelInfo = {
   description: string;
 };
 
-/** Static model list — enriched at runtime by useModelInfo */
+/** Static model list, enriched at runtime by useModelInfo */
 export const MODELS: ModelInfo[] = [
   {
     id: "minimax/minimax-m2.5",
